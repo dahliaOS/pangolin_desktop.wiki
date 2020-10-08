@@ -14,4 +14,5 @@ Flash external media with the dahliaOS image, boot it, and expand the filesystem
 3. `cd /dahlia`
 4. `cp -r /mnt/shells/pangolin_desktop pangolin_desktop`
 5. `reboot`
+
 The system will reboot into the updated desktop, if errors arise, run `rm /root/system-hive/*` to clear states.
