@@ -1,1 +1,4 @@
-To run Pangolin, `git clone https://github.com/dahlia-os/pangolin-desktop pangolin_desktop`, open the folder in an editor (We recommend Visual Studio Code), and either press run>debug, or in the terminal, type `flutter run`
+To run Pangolin: 
+* `git clone https://github.com/dahlia-os/pangolin-desktop pangolin_desktop`
+* Open the folder in an editor (we recommend Visual Studio Code)
+* Either press Run > Debug, or in the terminal, type `flutter run`
