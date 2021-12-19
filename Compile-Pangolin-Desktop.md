@@ -1,12 +1,13 @@
 ## Prerequisites
-* Flutter SDK (on `master` channel)
-* Compiled dahliaOS Linux-Based buildroot toolchain
-* Latest dahliaOS system image
-* Linux
-## Compiling and installing on dahliaOS
-1. First, clone Pangolin Desktop `git clone https://github.com/dahliaOS/pangolin_desktop.git`. 
-2. Then you'll need to check out the submodule "backend" via `git submodule update --init --recursive && cd backend && git checkout main`.
-3. Finally, to compile binaries, run `flutter build linux --debug` (substitute --debug with --release if needed).
+* Flutter SDK (on `master` channel) and desktop support enabled
+
+`flutter channel master`
+
+`flutter config --enable-linux-desktop` or `flutter config --enable-windows-desktop` or `flutter config --enable-macos-desktop`
+
+## Compiling
+1. First, clone Pangolin Desktop `git clone --recurse-submodules https://github.com/dahliaos/pangolin-desktop pangolin_desktop` and then drop into the directory via `cd pangolin_desktop`
+2. Finally, to compile binaries, run `flutter build linux --debug` (substitute --debug with --release if needed).
 
 When to process is finished, copy the binary bundle from `/output/build/linux`.
 
